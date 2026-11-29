@@ -6,3 +6,5 @@ GitHub uses these files when a repository under [vxxqv](https://github.com/vxxqv
 - [Code of conduct](CODE_OF_CONDUCT.md)
 - [Security reporting](SECURITY.md)
 - [Support](SUPPORT.md)
+
+Pull requests check issue template metadata and links between the shared policies.
